@@ -3,5 +3,5 @@
 * **Password:** password
 
 ## User account
-* **Username:** michellemaxwell
-* **Password:** 8r&45Ulq
+* **Username:** emilybuck
+* **Password:** @^&2VtT*
